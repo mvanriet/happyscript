@@ -64,6 +64,9 @@ class PanelLog_Base(wx.Panel):
     def OnBtnResume(self, event):
         pass
 
+    def OnButtonShowException(self, event):
+        pass
+
     def OnSelectLogLevel(self, event):
         pass
 

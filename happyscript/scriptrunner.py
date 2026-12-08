@@ -19,7 +19,8 @@ class ScriptThreadRunner:
         Maintains a recursion counter to allow scripts calling one another, using a single thread.
     """
     logger = logging.getLogger('happyscript.scriptrunner')
-    MARKER_LEVEL = 25
+    MARKER_LEVEL = logging.INFO + 5
+    EXCEPTION_LEVEL = logging.WARNING + 5
 
     def __init__(self, ctrl):
         pass

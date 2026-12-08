@@ -16,11 +16,13 @@ from .chart import Chart
 class ScatterChart(Chart):
 
     def add_series(self, name: str) -> ScatterSeries:
-        pass
+        """ Add a new series to the scatter chart.
 
-    def do_add_series(self, name: str) -> ScatterSeries:
-        """ Create a new series for this chart.
-            Base class will add it to the list of series
+        Args:
+            name (str): Name of the series.  Must be a valid Python identifier.
+
+        Returns:
+            ScatterSeries: The newly added series.
         """
         pass
 

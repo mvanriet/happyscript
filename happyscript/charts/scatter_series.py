@@ -16,9 +16,6 @@ from wx.lib import plot as wxplot
 class ScatterSeries(object):
 
     def __init__(self, chart, name, color):
-        """
-        Constructor
-        """
         pass
 
     @property
@@ -38,10 +35,5 @@ class ScatterSeries(object):
 
     def clear(self):
         """ Clear the data points.
-        """
-        pass
-
-    def get_points(self):
-        """ Returns all the data points.
         """
         pass

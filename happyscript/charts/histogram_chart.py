@@ -21,12 +21,6 @@ class HistogramChart(Chart):
     def add_series(self, name: str) -> HistogramSeries:
         pass
 
-    def do_add_series(self, name: str) -> HistogramSeries:
-        """ Create a new series for this chart.
-            Base class will add it to the list of series
-        """
-        pass
-
     def get_data_as_text(self) -> str:
         """ Returns the data of all series as text.
         """

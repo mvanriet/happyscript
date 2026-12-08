@@ -39,8 +39,3 @@ class HistogramSeries(object):
         """ Clear the data points.
         """
         pass
-
-    def get_points(self):
-        """ Returns all the data points.
-        """
-        pass

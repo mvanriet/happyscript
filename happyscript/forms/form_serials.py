@@ -12,6 +12,7 @@
 #=============================================================================================
 import re
 import wx
+import logging
 from .formsbase import FormSerials_Base
 
 class FormSerials(FormSerials_Base):
@@ -19,7 +20,6 @@ class FormSerials(FormSerials_Base):
         A label and match pattern can be given for each number.
         Result is a list of the serials, or None if user cancelled.
     """
-    static_item = None
 
     @classmethod
     def show(cls, count, labels=None, filters=None):
@@ -29,12 +29,6 @@ class FormSerials(FormSerials_Base):
             @param   labels  List of strings to show left from each serial number entry field
             @param   filters regular expression for each serial number.  Items can be None
             @return  list of serial numbers, or None if no user cancelled
-        """
-        pass
-
-    @classmethod
-    def cleanup(cls):
-        """ destroys form upon application end exit.
         """
         pass
 

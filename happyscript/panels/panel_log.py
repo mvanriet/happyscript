@@ -18,6 +18,7 @@ class PanelLog(PanelLog_Base):
     """ Panel with logging of all output with print().
         Also contains a command line to give user commands.
     """
+    EXCEPTION_LEVEL = logging.WARNING + 5
 
     def __init__(self, parent):
         """ @param parent   Control to put this panel in.  Typically a notebook.
@@ -49,6 +50,9 @@ class PanelLog(PanelLog_Base):
         pass
 
     def OnBtnResume(self, event):
+        pass
+
+    def OnButtonShowException(self, event):
         pass
 
     def OnSetFocus(self, event):

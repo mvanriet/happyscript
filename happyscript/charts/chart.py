@@ -98,11 +98,6 @@ class Chart(wxplot.PlotCanvas):
         """
         pass
 
-    def do_add_series(self, name):
-        """ To be implemented by derived class.
-        """
-        pass
-
     def get_series(self, name):
         """ Return a series by name, or None if it doesn't exist
         """

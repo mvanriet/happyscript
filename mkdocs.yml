@@ -2,10 +2,15 @@ site_name: HappyScript
 
 nav:
   - Home: index.md
-  - "Main classes":
+  - "Main Classes":
     - StaticScriptManager: static_script_manager.md
     - ScriptManager: script_manager.md
     - SplashMenu: splashmenu.md
+  - "Predefined Objects":
+    - Gui: gui_object.md
+  - "Internal Classes":
+    - ScatterChart: scatterchart.md
+    - ScatterSeries: scatterseries.md
 
 plugins:
   - search

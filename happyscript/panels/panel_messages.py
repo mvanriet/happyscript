@@ -17,6 +17,8 @@ from .panelsbase import PanelMessages_Base
 class PanelMessages(PanelMessages_Base):
     """ Panel with messages to display to test operator.
     """
+    MARKER_LEVEL = logging.INFO + 5
+    EXCEPTION_LEVEL = logging.WARNING + 5
 
     def __init__(self, parent):
         """ @param parent   Control to put this panel in.  Typically a notebook.
